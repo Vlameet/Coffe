@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f6f1e8"><meta name="description" content="MORRA — specialty coffee, свежая выпечка и маленькие паузы для больших мыслей.">
+<meta name="theme-color" content="#211b18"><meta name="description" content="MORRA — specialty coffee, свежая выпечка и маленькие паузы для больших мыслей.">
 <title>MORRA — coffee & slow moments</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -53,6 +53,51 @@ body{overflow-x:hidden}
 @keyframes tickerMove{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
+
+/* MORRA dark espresso palette */
+:root{--cream:#211b18;--paper:#2d2520;--ink:#f1e8dc;--muted:#b3a397;--sage:#8d9277;--sage-dark:#78836a;--peach:#c99473;--line:#493b32}
+body{background:var(--cream);color:var(--ink)}
+.announcement{background:#34372d;color:#d9ddca}
+.header{background:#211b18ed;border-color:var(--line)}
+nav{color:#d0c3b6}
+.icon-btn{color:var(--ink)}
+.hero h1 em,.eyebrow{color:#aab393}
+.btn{background:#a1a987;border-color:#a1a987;color:#211b18}
+.btn:hover{background:#c0c6a9;border-color:#c0c6a9}
+.btn.secondary{color:var(--ink);border-color:#756459}
+.image-tag{background:#332923;color:var(--ink);box-shadow:0 12px 35px #0005}
+.ticker{background:#59634d;color:#f5f0e5}
+.filter{border-color:var(--line);color:#c1b4a7}
+.filter.active,.filter:hover{background:#78836a;border-color:#78836a;color:#fff}
+.product{background:#2d2520;border-color:#493b32}
+.product-img{background:#40352d}
+.product-img .tag{background:#211b18e8;color:#f1e8dc}
+.add{border-color:#625247;color:#e8ddd0}
+.add:hover{background:#a1a987;border-color:#a1a987;color:#211b18}
+.story{background:#302e27}
+.story-text p,.feature p{color:#c0b4a8}
+.stat span{color:#b3a397}
+.feature{border-color:#51463b}
+.feature:hover{background:#39362d;border-color:#78836a}
+.visit{background:#30362c}
+.visit-card{background:#29231f}
+.hours{border-color:#51463b}
+.hours span:last-child{color:#c0b4a8}
+.detail label{color:#b4c09a}
+.detail small{color:#b3a397}
+.newsletter p{color:#b3a397}
+.subscribe input{background:#2d2520;border-color:#59493e;color:#f1e8dc}
+.subscribe input::placeholder,.form input::placeholder,.form textarea::placeholder{color:#9e9084}
+.subscribe button{background:#78836a;color:#fff}
+.footer{background:#171311}
+.overlay{background:#090706b8}
+.drawer,.modal-box{background:#2d2520;color:#f1e8dc}
+.drawer-head,.cart-item,.cart-bottom{border-color:#514238}
+.cart-item small,.modal-box>p{color:#b3a397}
+.qty button{background:#352b25;border-color:#59493e;color:#f1e8dc}
+.form input,.form select,.form textarea{background:#211b18;border-color:#59493e;color:#f1e8dc}
+.empty{color:#b3a397}
+.btn:disabled{opacity:.45}
 </style>
 </head>
 <body>
